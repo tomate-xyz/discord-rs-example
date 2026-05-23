@@ -1,15 +1,11 @@
 # discord-rs-example
 
-An example Discord Bot written in [Rust] with a custom slash- & optional prefix command and event handler.
-It uses [Serenity] & [Poise].
+[![serenity](https://img.shields.io/badge/serenity-0.12.4-green.svg)](https://github.com/serenity-rs/serenity)
+[![poise](https://img.shields.io/badge/poise-0.6.1-green.svg)](https://github.com/serenity-rs/poise)
 
-[Rust]: https://rust-lang.org/
-[Serenity]: https://github.com/serenity-rs/serenity
-[Poise]: https://github.com/serenity-rs/poise
+An example Discord Bot written in [Rust](https://rust-lang.org/) with a custom slash- & optional prefix command and event handler.
 
 ## Running the Bot
-
-To run the bot, you must provide your credentials via environment variables. Example usage:
 
 ```bash
 DISCORD_TOKEN="your_token_here" \
@@ -19,9 +15,11 @@ cargo run --release
 
 ## Environment Variables
 
-- DISCORD_TOKEN: The secret token from the [Discord Developer Portal](https://discord.com/developers/applications).
-- RUST_LOG: Controls the logging verbosity. Setting it to info provides standard execution updates, while debug shows more detailed event data.
-- PREFIX: The prefix for text commands (default: `*`).
+| ENV           | Description                                                                                       |
+| ------------- | ------------------------------------------------------------------------------------------------- |
+| DISCORD_TOKEN | The secret token from the [Discord Developer Portal](https://discord.com/developers/applications) |
+| RUST_LOG      | Controls logging verbosity. `info` gives standard updates, `debug` shows detailed event data      |
+| PREFIX        | Prefix for text commands (default: `*`)                                                           |
 
 ## Commands
 
